@@ -1,6 +1,6 @@
 # MO9AWIL Handbook
 
-The public handbook of [MO9AWIL](https://mo9awil.ma): how the organization thinks, what it builds, how its people work, and the engineering standards it expects.
+The public handbook of [MO9AWIL](https://github.com/MO9AWILDOTMA): how the organization thinks, what it builds, how its people work, and the engineering standards it expects.
 
 ## Run it
 

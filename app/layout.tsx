@@ -71,8 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <footer className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-line py-8 text-sm text-muted">
               <p>MO9AWIL, Rabat, Morocco</p>
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
-                <li><a href="https://mo9awil.ma" rel="noopener noreferrer" className="transition-colors hover:text-ink">mo9awil.ma</a></li>
-                <li><a href="https://mouhassib.ma" rel="noopener noreferrer" className="transition-colors hover:text-ink">mouhassib.ma</a></li>
+                <li><a href={site.github} rel="noopener noreferrer" className="transition-colors hover:text-ink">GitHub</a></li>
                 <li><Link href="/resources/contact" className="transition-colors hover:text-ink">Contact</Link></li>
               </ul>
             </footer>

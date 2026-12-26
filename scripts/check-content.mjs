@@ -19,7 +19,7 @@ const parser = unified().use(remarkParse).use(remarkGfm).use(remarkMdx);
 const problems = [];
 
 const ALLOWED_EMAILS = ["contact@mo9awil.com"];
-const ALLOWED_HOSTS = ["mo9awil.ma", "mouhassib.ma", "github.com"];
+const ALLOWED_HOSTS = ["github.com"];
 const PRIVATE_PATTERNS = [
   [/\b(gh[pousr]_|github_pat_|sk-|xox[abp]-|AKIA)[A-Za-z0-9_-]{8,}/, "looks like a credential"],
   [/-----BEGIN [A-Z ]*PRIVATE KEY-----/, "contains a private key"],

@@ -44,7 +44,7 @@
   {
     "id": "resources",
     "title": "Resources",
-    "summary": "Repositories, websites and contact details.",
+    "summary": "Repositories, useful links and contact details.",
     "pages": ["repositories", "websites-and-documentation", "contact"]
   }
 ]

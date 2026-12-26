@@ -17,7 +17,7 @@ export default function Home() {
     name: site.name,
     url: site.url,
     description: site.description,
-    publisher: { "@type": "Organization", name: site.organization, url: "https://mo9awil.ma" },
+    publisher: { "@type": "Organization", name: site.organization, url: site.github },
   };
   return (
     <div className="page-enter max-w-[60rem]">
