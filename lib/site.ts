@@ -8,4 +8,5 @@ export const site = {
   /** Set NEXT_PUBLIC_SITE_URL when a custom domain is attached. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? (host ? `https://${host}` : "http://localhost:3000"),
   github: "https://github.com/MO9AWILDOTMA",
+  repository: "https://github.com/MO9AWILDOTMA/mo9awil-handbook",
 } as const;

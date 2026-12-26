@@ -1,42 +1,54 @@
 ---
 title: Jira is required
 navTitle: Jira
-description: Jira is our task-management system. Every development task has a ticket, without exception.
+description: Jira is the system of record for development. Every development task has an issue before work begins.
 related: [workflow/issue-lifecycle, workflow/branches-and-pull-requests, workflow/how-work-enters]
 ---
 
 <Note kind="required">
-No development work starts without a Jira ticket. This covers features, fixes, refactoring, maintenance, documentation and AI-assisted work, whatever the size.
+No development work starts without a Jira issue. This covers features, fixes, refactoring, maintenance and AI-assisted work, whatever the size. If there is no issue, stop, and create or request one first.
 </Note>
+
+A chat message, a verbal request, a TODO comment or a plan written by an AI tool does not replace the issue.
 
 ## Why we insist
 
-- **One place to look.** Anyone can see what is in progress, who owns it and why it exists.
-- **A trace.** From a line of code you can find the pull request, then the ticket, then the reason.
-- **An honest picture.** Work that isn't recorded can't be planned, handed over or credited.
+- **One place to look.** Anyone can see what is in progress, who is responsible and why it exists.
+- **A trace.** From a line of code you can find the pull request, then the issue, then the reason.
+- **No hidden scope.** Work that isn't recorded can't be planned, reviewed or handed over.
+
+## What an issue contains
+
+- A clear problem or outcome
+- The product and repository it concerns
+- The scope and, where useful, what is explicitly out of scope
+- [Acceptance criteria](/workflow/issue-lifecycle) that can be verified
+- A priority, and someone responsible
+- Dependencies, risks and links
+
+If something is ambiguous, clarify it. Don't invent requirements to make an issue look complete.
 
 ## What it means in practice
 
 | Situation | What to do |
 | --- | --- |
-| You notice a small bug while working on something else | Create a ticket for it. Fix it separately. |
-| The fix takes two minutes | Create the ticket anyway. One sentence is enough. |
-| The scope grows while you work | Update the ticket, or split the extra part into a new one. |
-| You agreed on something in a conversation | Write the conclusion on the ticket. |
-| An AI tool produced the change | The same rule applies, and a person owns the ticket. |
+| You notice a small bug while working on something else | Create an issue for it. Fix it separately. |
+| The fix takes two minutes | Create the issue anyway. |
+| You discover something that changes the scope | Record it in Jira before you expand the work. |
+| The work covers several repositories | Link the issues, and state which repository owns each change. |
+| You agreed on something in a conversation | Write the conclusion on the issue. |
+| An AI agent does the work | The same rule applies. See [Roles](/ai/roles). |
 
-## What a ticket contains
+## The one exception
 
-- A title that describes the outcome or the defect.
-- The problem and who it affects.
-- [Acceptance criteria](/workflow/issue-lifecycle).
-- One assignee, who is the owner.
-- Links to the pull request and to related tickets.
+During an outage, restoring service comes first. If the issue can't be created before that, create it as soon as service is back, and record the reason, the timeline, the actions taken, the review and the follow-up.
+
+This exception exists for incidents. It is not a way around the rule.
 
 ## GitHub issues
 
-An issue opened on a public repository is a welcome way to reach us. It doesn't replace the ticket: when we decide to work on an issue, we create a Jira ticket and link the two.
+An issue opened on a public repository is a welcome way to reach us. It doesn't replace the Jira issue: a Jira issue comes first when we decide to work on it.
 
 <Note>
-Our Jira workspace is not public. Outside contributors don't need access to it. A maintainer creates the ticket and gives you its key.
+Our Jira workspace is not public, and outside contributors don't need access to it. A maintainer creates the issue and gives you its key.
 </Note>

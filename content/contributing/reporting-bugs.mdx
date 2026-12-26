@@ -16,22 +16,25 @@ If the bug exposes data or lets someone do what they shouldn't, do not report it
 ## What to include
 
 ```md
-**What happened**
+**Product and version**
+Which product or repository, and where you saw it.
+
+**Summary**
 The invoice total stays at 0 after adding a line.
 
-**What I expected**
-The total updates as soon as the line is saved.
-
-**Steps**
+**Steps to reproduce**
 1. Create an invoice
 2. Add a line with quantity 2 and price 100
 3. Save
 
-**Where**
-Browser and version, device, and the page address.
+**Expected**
+The total updates as soon as the line is saved.
 
-**How often**
-Every time / sometimes / once.
+**Actual**
+The total stays at 0 until the page is reloaded.
+
+**Impact**
+Who is affected? Is there a workaround?
 ```
 
 Add a screenshot or the exact error message if you have it. Remove names, amounts and any other real customer information first.
@@ -40,8 +43,10 @@ Add a screenshot or the exact error message if you have it. Remove names, amount
 
 - **A public repository:** open an issue there.
 - **One of our websites or services:** write to [contact@mo9awil.com](mailto:contact@mo9awil.com).
-- **You work with us:** create a Jira ticket directly.
+- **You work with us:** create a Jira issue directly.
 
 ## What happens next
 
-We try to reproduce the bug. If we can, it gets a Jira ticket and a priority based on who is affected and how badly. If we can't, we will ask you for more detail.
+We try to reproduce the bug. If we can, it gets a Jira issue and a priority. If we can't, we will ask you for more detail.
+
+A fix deals with the cause, and comes with a test that stops the bug from returning, or a written reason why a test doesn't apply.

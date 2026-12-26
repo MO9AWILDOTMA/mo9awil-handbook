@@ -4,36 +4,47 @@ description: Protect what people entrust to us. Collect less, expose less, and s
 related: [ai/data-protection, contributing/reporting-bugs, engineering/releases]
 ---
 
-Our work touches business and accounting information. A mistake here can harm people who never chose to trust us directly.
+Our work touches business and accounting information. These expectations apply to every repository, contributor and tool.
 
 ## Rules without exceptions
 
 <Note kind="required">
 
-- Never commit a password, key, token or other secret, including in a private repository.
-- Never put real customer data in code, tests, tickets, screenshots or examples.
-- Never send confidential information to a tool or service that has not been approved for it.
+- Never commit a password, key, token, certificate or other secret.
+- Never commit real customer records, accounting or identity documents, bank statements, payroll data or production exports.
+- Keep sensitive data out of tickets, pull requests, prompts, logs, screenshots and test files.
 
 </Note>
 
+Commit an example configuration file with placeholder values. Real values stay in ignored local files or in an approved secret manager. For tests, use invented data, or data that has been properly anonymized.
+
 ## Building safely
 
-- **Ask for less.** If a feature works without a piece of personal data, don't collect it.
-- **Grant the least access that works.** This applies to people, services and keys.
-- **Check permissions on the server.** Hiding a button is not access control.
-- **Treat outside input as untrusted.** That includes uploaded files, web hooks and data from partners.
-- **Keep sensitive values out of logs.** Record what happened, not the content.
-- **Update dependencies.** Known vulnerabilities are handled as defects, not as housekeeping.
+- **Enforce access on the server.** Hiding a button is not access control.
+- **Keep customers separate.** Where a system serves several customers, every path to the data has to respect the boundary between them.
+- **Validate outside input at the boundary.** That includes uploaded files, webhooks and data from partners.
+- **Grant the least access that works.** Use separate access for development, testing and production.
+- **Read only the data that the task requires.**
+- **Protect data in transit and at rest.** Take particular care with sessions, tokens and password resets.
+- **Keep secrets and unnecessary personal data out of logs.**
+- **Review before you adopt.** This covers new dependencies, permissions and integrations.
+
+This is a baseline. It doesn't replace a threat analysis for a specific product, or a legal review where one applies.
 
 ## If a secret leaks
 
-1. Revoke or rotate it immediately. Deleting the commit is not enough.
-2. Tell the owner of the system.
+1. Rotate it immediately. Removing it from the latest commit is not enough.
+2. Tell the maintainer of the system.
 3. Check whether it was used.
 4. Record what happened, and what will prevent it.
 
-You will not be blamed for reporting quickly. Silence is what makes a leak serious.
+Report it quickly, even if you are not sure. Silence is what makes a leak serious.
 
 ## Reporting a vulnerability
 
-Do not open a public issue. Write to [contact@mo9awil.com](mailto:contact@mo9awil.com) with "Security" in the subject. Describe the problem and how to reproduce it, and leave out any personal data you came across.
+<Note kind="required">
+Do not open a public issue, and do not publish details of how to exploit the problem.
+</Note>
+
+1. Write to [contact@mo9awil.com](mailto:contact@mo9awil.com) with "Security" in the subject. Say which product or repository is affected, and ask for a private channel. Leave the technical details out of this first message.
+2. In the private channel, describe the impact, the affected version, and the steps to reproduce it without exposing real data. Add a possible fix if you have one.

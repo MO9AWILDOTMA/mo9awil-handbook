@@ -33,7 +33,7 @@
     "id": "ai",
     "title": "AI-assisted development",
     "summary": "Using AI tools without giving away responsibility.",
-    "pages": ["responsible-use", "accountability", "verification", "review-and-testing", "data-protection", "ai-contributions"]
+    "pages": ["responsible-use", "roles", "accountability", "verification", "review-and-testing", "data-protection", "ai-contributions"]
   },
   {
     "id": "contributing",

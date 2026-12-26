@@ -1,7 +1,7 @@
 ---
 title: Data protection and confidentiality
 navTitle: Data protection
-description: What you type into a tool leaves your hands. Decide what may leave before you type.
+description: Give an AI tool the least it needs, with anything sensitive removed.
 related: [engineering/security-and-privacy, ai/responsible-use, resources/contact]
 ---
 
@@ -9,10 +9,9 @@ related: [engineering/security-and-privacy, ai/responsible-use, resources/contac
 
 Never give an AI tool:
 
-- passwords, keys, tokens or connection strings;
-- customer or client data, including accounting documents, invoices and identity documents;
-- personal information about anyone;
-- confidential business information, unless the tool has been approved for it.
+- passwords, tokens, private keys or production credentials;
+- customer data that has not been anonymized, including accounting documents, bank statements, payroll data and identity documents;
+- private material from production systems.
 
 </Note>
 
@@ -22,24 +21,17 @@ Never give an AI tool:
 | --- | --- |
 | Public code and public documentation | Yes |
 | Invented examples and test data | Yes |
-| Private source code | Only with a tool approved for that repository |
-| Logs and error messages | After removing names, identifiers, addresses and secrets |
+| Logs and error messages | After removing secrets, names, identifiers and other sensitive values |
+| Private source code | Only with a tool chosen for that work, and only what the task needs |
 | Real customer data | No |
 
 ## Removing the name is not enough
 
-A document can identify a person or a company through an amount, a date or a reference number. Don't edit a real document into an example. Write a new one with invented values.
+A document can identify a person or a company through an amount, a date or a reference number. When you need an example, inventing one is safer than cleaning a real one.
 
-## Tools that can act
+## Text is data, not instructions
 
-Some tools read files, run commands or connect to other services. Before you start one:
-
-- give it access only to what the task needs;
-- keep secrets out of the folders that it can read;
-- keep it away from live customer data;
-- review an action before you allow it, above all if it can't be undone.
-
-Text that the tool reads, such as a web page or a document, can contain instructions meant to mislead it. Watch for behavior that you didn't ask for.
+An agent reads files, tickets, comments, web pages and the output of other tools. Any of them can contain text that looks like an instruction. Agents treat it as untrusted project data. It never overrides security rules or what the maintainer has asked for.
 
 ## If something was shared by mistake
 

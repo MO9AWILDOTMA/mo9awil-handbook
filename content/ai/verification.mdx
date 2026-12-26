@@ -1,19 +1,31 @@
 ---
 title: Verification requirements
 navTitle: Verification
-description: Treat AI output as a draft from someone who is confident, fast and sometimes wrong.
+description: Treat AI output as untrusted until it has been checked, and report only what you know.
 related: [ai/review-and-testing, engineering/testing, workflow/testing-before-merge]
 ---
 
-This page is for the person using the tool. Verification happens before you ask anyone else to look.
+## Three words with exact meanings
 
-## Before you submit
+| Say | Only when |
+| --- | --- |
+| Implemented | The code was changed |
+| Verified | The relevant checks were actually run |
+| Deployed | The deployment was confirmed |
 
-- [ ] You have read every line, and you understand it.
-- [ ] You have run it, and it does what the ticket asks for.
+They are not interchangeable. A change can be implemented without being verified, and verified without being deployed.
+
+<Note kind="required">
+Never invent a test result, a log, a deployment, an approval or a user's acceptance. If a check was not run, or its result is unknown, say so.
+</Note>
+
+## Before you ask for a review
+
+- [ ] You have read the full diff, and you understand it.
+- [ ] It does what the Jira issue asks for, and nothing else.
+- [ ] The relevant checks were run, and you have their real results.
 - [ ] Functions, options and packages that it uses exist and are the ones you intended.
-- [ ] Facts, figures and rules were checked against a primary source.
-- [ ] Nothing outside the scope of the task was changed.
+- [ ] Facts, figures and rules were checked against a reliable source.
 
 ## Typical mistakes to look for
 
@@ -22,10 +34,9 @@ This page is for the person using the tool. Verification happens before you ask 
 | An API or package that does not exist | Open its official documentation. Check the exact package name before you install it. |
 | Tests that always pass | Break the code on purpose, and confirm that the test fails |
 | Errors that are caught and ignored | Search the change for empty or generic error handling |
-| An outdated rule or version | Check the date and origin of the source |
 | Extra changes that nobody asked for | Read the full diff, including files that you did not expect |
 | A summary that claims more than was done | Trust the diff and the test output, not the summary |
 
 ## Match the effort to the risk
 
-A reworded sentence needs one careful read. A change to a tax calculation needs tests, a source and a reviewer who knows the subject. Ask what would happen if it were wrong and nobody noticed for a month.
+A reworded sentence needs one careful read. A change to a tax calculation needs tests, a source and a reviewer who knows the subject.

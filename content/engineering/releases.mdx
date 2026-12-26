@@ -7,7 +7,8 @@ related: [workflow/definition-of-done, engineering/testing, culture/ownership]
 
 ## Before a release
 
-- [ ] The change has been reviewed and merged through a pull request.
+- [ ] The change has been reviewed and accepted.
+- [ ] A maintainer has authorized the release.
 - [ ] The automated checks pass on the exact version being released.
 - [ ] Required configuration and data migrations are ready and described.
 - [ ] You know how to undo it.
@@ -19,7 +20,7 @@ A release with one change tells you what caused a problem. A release with twenty
 
 ## After a release
 
-The owner of the change checks it in the live environment. Go through the main path as a user would, and look at the errors. "It deployed" is not the same as "it works".
+The person responsible for the change checks it in the live environment. Go through the main path as a user would, and look at the errors. Say that something is deployed only once you have confirmed it.
 
 ## When a release causes harm
 
@@ -27,8 +28,8 @@ Undo first, investigate second. Restoring a working version is nearly always fas
 
 ## Data migrations
 
-Treat these with extra care, because code can be rolled back more easily than data. Test the migration on realistic invented data, make sure a backup exists, and avoid removing a column or table in the same release that stops using it.
+Treat these with extra care, because code can be rolled back more easily than data. Keep it reversible where practical, document how to recover, test it on realistic invented data, make sure a backup exists, and avoid removing a column or table in the same release that stops using it.
 
 <Note kind="open">
-Environments, release approvals and hosting details are not described publicly.
+Environments, hosting and deployment details are not described publicly.
 </Note>

@@ -4,36 +4,25 @@ description: One shared meaning of "done", so that finished work stays finished.
 related: [workflow/testing-before-merge, workflow/issue-lifecycle, engineering/releases]
 ---
 
-A task is done when all of this is true. Until then it is in progress, however close it is.
+<Note kind="required">
+A task is not done because the code is written, a pull request is open or an AI agent says that it is finished. It is done when every condition below that applies has been met.
+</Note>
 
 ## The checklist
 
-### The work
+- [ ] The acceptance criteria are met.
+- [ ] The implementation has been reviewed and accepted.
+- [ ] The required automated checks pass.
+- [ ] The relevant manual verification is complete.
+- [ ] Documentation and operational notes are up to date.
+- [ ] Security, data and migration implications have been addressed.
+- [ ] The change is merged, or released through the repository's approved process.
+- [ ] Jira shows the right status and links, and reflects what was delivered.
 
-- [ ] Every acceptance criterion on the Jira ticket is met.
-- [ ] Known limitations are written down, each with its own ticket.
+## When a condition is not met
 
-### The code
+Leave the issue in the status that matches reality, and write down what is blocking it. "Almost done" is a useful comment, and it is not a status.
 
-- [ ] A person other than the author has reviewed and approved it.
-- [ ] It is merged into the main branch, with all checks passing.
-- [ ] It contains no secrets, no customer data and no leftover debugging code.
+## When a condition does not apply
 
-### The proof
-
-- [ ] New behavior is covered by tests at the right level.
-- [ ] The author has verified the change by using it.
-
-### The record
-
-- [ ] Documentation matches the new behavior.
-- [ ] Significant decisions are recorded.
-- [ ] The ticket links to the pull request and reflects what was delivered.
-
-## When an item does not apply
-
-Some items won't apply to every task. A text correction doesn't need an automated test. Say so in the pull request, so that the reviewer knows it was considered and not forgotten.
-
-## Done and released
-
-Done means ready to release. If a task is only useful once customers have it, make the release part of its acceptance criteria and follow the [release practices](/engineering/releases).
+Some conditions won't apply to every task. A text correction has no migration. Say so in the pull request, so that the reviewer knows it was considered and not forgotten.

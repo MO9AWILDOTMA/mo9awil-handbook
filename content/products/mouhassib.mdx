@@ -1,6 +1,6 @@
 ---
 title: Mouhassib.ma
-description: Accounting and business-management software for the Moroccan market. Currently in development.
+description: Accounting software for Moroccan accounting firms and businesses. Currently in development.
 related: [products/direction, products/how-they-relate, engineering/security-and-privacy]
 ---
 
@@ -19,14 +19,16 @@ Do not describe any Mouhassib.ma feature as available, to anyone, until its rele
 
 ## What it is intended to do
 
-The product is being built to support accounting and business management in the Moroccan context. That is the intended scope. It isn't a list of finished features, and it may change as we learn from the people it is for.
+The product is being built for Moroccan accounting firms, and for the accounting and business workflows around them. That is the intended scope. It isn't a list of finished features, and it may change as we learn from the people it is for.
 
 When there is something to use, it will be announced on [mouhassib.ma](https://mouhassib.ma) and this page will be updated.
 
 ## What the domain asks of us
 
-Accounting software has little room for approximation, and the information in it belongs to other people. This has direct consequences for how we build it:
+Accounting software has little room for approximation, and the information in it belongs to other people. These rules apply to any work on it:
 
-- A calculation needs a test that shows it is right, including at the edges.
-- A legal or tax rule needs a source that a reviewer can check.
-- Real accounting documents never become sample data. See [Security and privacy](/engineering/security-and-privacy).
+- **Preserve verified rules.** An accounting rule that has been verified changes only when a Jira issue explicitly says so.
+- **Test the figures.** Calculations, journal entries, balances and taxes are covered by regression tests with representative examples.
+- **Respect the past.** Never silently reinterpret historical data or what an accounting term means.
+- **Show uncertainty.** Information read automatically from a document stays marked as unverified until a person has checked it.
+- **Protect documents.** Real accounting documents never become sample data. See [Security and privacy](/engineering/security-and-privacy).

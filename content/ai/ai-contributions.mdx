@@ -1,31 +1,33 @@
 ---
 title: Rules for AI-generated contributions
 navTitle: AI-generated contributions
-description: What a contribution must meet when AI tools produced a meaningful part of it.
-related: [contributing/pull-request-process, ai/accountability, workflow/jira]
+description: What a contribution must meet when an AI tool did the work, from the Jira issue to the final report.
+related: [ai/roles, workflow/branches-and-pull-requests, workflow/definition-of-done]
 ---
-
-These rules apply to everyone, inside and outside the organization.
 
 ## The rules
 
-1. **Start from a ticket.** AI-assisted work needs a [Jira ticket](/workflow/jira) with acceptance criteria before it begins.
-2. **Put a person behind it.** A person submits it, answers for it and responds to the review.
-3. **Say so.** Mention in the pull request that AI tools contributed, and to what.
-4. **Keep it focused.** One purpose, a reviewable size and no unrelated changes.
-5. **Show the evidence.** Describe what you verified and how.
-6. **Respect the source.** Don't submit code whose origin or license you have reason to doubt.
+1. **Start from a Jira issue.** Without one, the work doesn't begin.
+2. **Stay in scope.** Make the smallest change that can be reviewed. Don't refactor unrelated code or add speculative work.
+3. **Record discoveries.** If something changes the scope, update Jira before expanding the implementation.
+4. **Use a pull request.** Put the Jira key in the branch name and in the pull request.
+5. **Meet the same bar.** AI-assisted work is reviewed and tested like any other work.
+6. **Leave Done to the evidence.** An agent reporting that it has finished doesn't make a task [done](/workflow/definition-of-done).
 
-## What to write in the pull request
+## What to report at the end
 
-> AI assistance: drafted the CSV parser and its tests. I rewrote the date handling, checked the column format against the specification, and tested with an empty file and with 5,000 invented rows.
+- The Jira key and its status
+- The repository, the branch and the files that changed
+- What behaves differently, and the trade-offs that were made
+- The exact checks that were run, and their results
+- The checks that were not run, and why
+- Risks, assumptions, blockers and follow-up issues
+- The pull request, if there is one
 
-There is no penalty for saying it. It helps the reviewer know where to look. Autocompletion of a few words does not need a mention.
+An example:
 
-## What we will close
+> KEY-123, in review. Changed the CSV export and its tests. Invoices without a due date now export an empty value; before, the export failed. Ran lint, type checks and unit tests: all pass. Not run: end-to-end tests, because no environment was available. Risk: other tools that read the file may expect a date.
 
-- Changes that the author can't explain.
-- Bulk or automated submissions that no one has asked for.
-- Bug or security reports that nobody has reproduced.
+## If you are contributing from outside
 
-We will say why, and you are welcome to come back with a version that meets the rules.
+The same rules apply. A maintainer gives you the Jira key once the change has been agreed. See [Getting started](/contributing/getting-started).

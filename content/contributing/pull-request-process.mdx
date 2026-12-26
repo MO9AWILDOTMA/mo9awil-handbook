@@ -7,13 +7,13 @@ related: [workflow/branches-and-pull-requests, workflow/code-review, workflow/de
 ## Step by step
 
 <Stages>
-<Stage name="Agree">The change has a Jira ticket, and you have its key. If you are outside the organization, a maintainer gives it to you.</Stage>
-<Stage name="Branch">Fork the repository, or create a branch if you have access. Include the key in the branch name.</Stage>
+<Stage name="Agree">The change has a Jira issue, and you have its key. If you are outside the organization, a maintainer gives it to you.</Stage>
+<Stage name="Branch">Fork the repository, or create a branch if you have access. Name it `<ISSUE-KEY>/<short-description>`.</Stage>
 <Stage name="Build">Make the change in small commits, with its tests and documentation.</Stage>
 <Stage name="Check">Go through [Testing before merging](/workflow/testing-before-merge) and read your own diff.</Stage>
 <Stage name="Open">Open the pull request and fill in the description below.</Stage>
 <Stage name="Review">Reply to the comments, and push fixes to the same branch.</Stage>
-<Stage name="Merge">Once it is approved and the checks pass, it is merged and the ticket is updated.</Stage>
+<Stage name="Merge">Once it is approved and the checks pass, it is merged and Jira is updated.</Stage>
 </Stages>
 
 ## A description you can copy
@@ -21,19 +21,27 @@ related: [workflow/branches-and-pull-requests, workflow/code-review, workflow/de
 If the repository has its own template, use that one instead.
 
 ```md
-## Why
-KEY-123: the problem, in one sentence.
+## Jira
+KEY-123, with a link. This change is within its scope.
 
-## What changed
-The approach, and anything you decided against.
+## Summary
+What changed, and why?
 
-## How it was checked
-Tests added, and what you tried by hand.
-What you did not check.
+## Impact
+Product, repository, and what users will notice.
 
-## Notes for the reviewer
-Risks, open questions, screenshots.
-AI assistance: none, or what it was used for.
+## Implementation
+The approach, and the important trade-offs.
+
+## Validation
+Commands that were run, and their real results.
+Checks that were not run, and why.
+
+## Security, data and operations
+Access, migrations, configuration, deployment and rollback.
+
+## Risks and limitations
+Known risks, assumptions, and work that is not included.
 ```
 
 ## If it is not merged

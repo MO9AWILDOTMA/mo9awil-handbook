@@ -1,43 +1,62 @@
 ---
 title: Branches and pull requests
-description: One ticket, one branch, one pull request that a reviewer can follow.
+description: One Jira issue, one short-lived branch, one pull request that a reviewer can follow.
 related: [workflow/code-review, workflow/jira, contributing/pull-request-process]
 ---
 
+<Note kind="required">
+Every branch and every pull request carries its Jira key. Changes are delivered through a pull request, never by pushing directly to a protected default branch.
+</Note>
+
 ## Branches
 
-- Work on a branch, never directly on the main branch.
-- Use one branch per ticket, and include the Jira key in its name so the two can be matched.
-- Keep it short-lived. Update it from the main branch often, and delete it after merging.
+Start with the Jira key, followed by a short description in lowercase:
 
-<Note kind="open">
-The exact branch-name format and merge strategy depend on the repository. Follow its contributing guide or its recent history.
-</Note>
+```text
+<ISSUE-KEY>/<short-description>
+
+KEY-123/fix-subscription-renewal
+```
+
+- Use the real key of the issue. Never make one up.
+- Create the branch from the current base branch, and keep it short-lived.
+- Don't rewrite the history of a shared branch unless a maintainer has authorized it.
 
 ## Commits
 
-Make each commit one logical step, and write its message for someone reading the history in a year. Say what changes and, if it isn't obvious, why.
+Keep each commit focused, explain the intent, and include the Jira key where practical:
 
 ```text
-Keep typed values when invoice validation fails
+KEY-123: keep typed values when invoice validation fails
 
 The form was reset on every error, so users had to
 enter all lines again after one missing field.
 ```
 
+Leave out unrelated formatting, generated files and build output, unless the repository requires them.
+
 ## Pull requests
 
-A pull request answers four questions before the reviewer asks them:
+A pull request contains:
 
-1. **Why?** The Jira key and one sentence on the problem.
-2. **What?** The approach, and anything you decided against.
-3. **How was it checked?** The tests you added and what you tried by hand.
-4. **What should I look at closely?** Risks, doubts and anything unusual.
+1. **The Jira key**, in the title or the body, with a link to the issue.
+2. **The problem, the approach and the impact.**
+3. **The checks you ran**, with their real results, and the ones you did not run, with the reason.
+4. **What it affects:** migrations, configuration, security and deployment.
+5. **Known limitations and follow-up work**, stated openly.
 
-Add screenshots for visual changes. State whether AI tools contributed in a meaningful way, as described in [Rules for AI-generated contributions](/ai/ai-contributions).
+Add screenshots or a recording when the interface changes in a meaningful way.
 
 ## Keep it reviewable
 
-- One purpose per pull request. Move unrelated cleanup elsewhere.
-- Review your own diff before asking anyone else to.
-- Open a draft if you want early input, and say so.
+- Stay within the scope of the issue. Unrelated changes get their own.
+- Make it small enough to understand and test.
+- Review your own diff for accidental files, debugging code and secrets before you ask for a review.
+
+## Urgent fixes
+
+A maintainer can document an exceptional process for a hotfix. Without one, an urgent fix goes through a pull request like any other. The [Jira rule](/workflow/jira#the-one-exception) still applies.
+
+<Note kind="open">
+The merge strategy depends on the repository. Follow its contributing guide.
+</Note>

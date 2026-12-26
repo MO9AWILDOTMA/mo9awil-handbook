@@ -1,0 +1,35 @@
+---
+title: Roles of people and AI tools
+navTitle: Roles
+description: Which tool does what, and which decisions always belong to a person.
+related: [ai/accountability, ai/ai-contributions, workflow/jira]
+---
+
+## Who does what
+
+| Role | Responsible for |
+| --- | --- |
+| Human maintainer | Sets priorities, confirms scope, settles product questions, approves changes and accepts the outcome |
+| Claude | Primary coding agent. Carries out implementation work within the project's instructions and the scope of the Jira issue. |
+| ChatGPT | Support for planning, technical analysis, prompt preparation, documentation and review. It is not a member of the development team, and not the primary implementation agent. |
+| Other agents and local models | Bounded tasks that a maintainer has explicitly assigned to them |
+
+Every one of them works under the same Jira, security and review requirements, and their output is checked to the same standard as work written by a person.
+
+## What a tool does not decide
+
+Tools do not own product decisions. The maintainer remains accountable for scope, priorities, approval and acceptance.
+
+<Note kind="required">
+An AI agent does not merge or release a change unless the maintainer and the repository's policy explicitly authorize it.
+</Note>
+
+## Before an agent starts
+
+1. It identifies the Jira issue, and confirms its scope and acceptance criteria.
+2. It confirms the target repository and branch.
+3. It reads the README, and the contributor and agent instructions of that repository.
+4. It inspects the relevant code and tests, and does not assume how they work.
+5. It looks for existing or open work, to avoid doing the same thing twice.
+
+If there is no Jira issue, the agent stops and asks for one. A task being small does not change that.

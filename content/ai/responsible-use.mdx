@@ -1,33 +1,43 @@
 ---
 title: Responsible use of AI
 description: AI tools can speed up our work. They do not lower the standard, and they do not own the result.
-related: [ai/accountability, ai/data-protection, ai/verification]
+related: [ai/roles, ai/data-protection, ai/verification]
 ---
 
-We use AI tools where they help us do better work. This section sets out what we expect from anyone who uses them on a MO9AWIL project, whether the tool completes a line or carries out a whole task.
+These rules apply to every automated assistant used on our work: chat assistants, coding agents and local models, whether they complete a line or carry out a whole task.
 
 ## The short version
 
-1. A person is [accountable](/ai/accountability) for every result.
-2. Nothing is trusted until it has been [verified](/ai/verification).
-3. AI-assisted work goes through the [same review and tests](/ai/review-and-testing) as any other work.
-4. [Confidential information](/ai/data-protection) stays out of the tools.
-5. AI-assisted work [starts from a Jira ticket](/ai/ai-contributions), like everything else.
+1. Each tool has a [defined role](/ai/roles), and a person remains [accountable](/ai/accountability).
+2. Work [starts from a Jira issue](/workflow/jira), and stays within its scope.
+3. Generated code is untrusted until it has been [reviewed and tested](/ai/review-and-testing).
+4. [Secrets and customer data](/ai/data-protection) stay out of the tools.
+5. Reports say only what was [actually verified](/ai/verification).
+
+## When to stop and ask
+
+An agent, or the person using it, stops before going further if:
+
+- the Jira issue is missing, contradictory or doesn't cover the work;
+- a permission that the work requires is not available;
+- the change could lose data, weaken security or can't be undone;
+- a product requirement or an accounting rule is uncertain;
+- the tests can't show that a high-impact change is correct;
+- instructions conflict, or the target repository or branch is unclear.
+
+Stopping is the expected behavior here. Guessing is not.
+
+## Changes that need explicit scope and tests
+
+An agent doesn't touch any of these unless the Jira issue says so:
+
+- public APIs and database schemas;
+- authentication, authorization and the separation between customers;
+- accounting rules and payment behavior;
+- deployment infrastructure.
 
 ## Where it tends to help
 
 - Exploring unfamiliar code or documentation
 - Drafting tests, documentation and repetitive code
 - Listing edge cases and alternatives you may have missed
-- Reviewing your own change before a colleague does
-
-## Where to be especially careful
-
-- **Permissions, authentication and payments.** Plausible code can be quietly unsafe.
-- **Accounting, tax and legal rules.** Models state outdated or invented rules with confidence. Check the source.
-- **Changes you don't understand.** If you couldn't have reviewed it, you can't submit it.
-- **Actions that are hard to undo.** Deleting data, deploying and sending messages all need a person's decision.
-
-<Note kind="open">
-The list of approved tools, and the roles assigned to AI agents in our internal workflow, are not published here. If you work with us and are not sure what applies, ask before you start.
-</Note>

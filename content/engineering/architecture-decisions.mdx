@@ -7,11 +7,12 @@ related: [engineering/documentation, culture/collaboration, workflow/how-work-en
 
 ## When to write a decision record
 
-Write one when a choice is hard to reverse, affects more than one part of the system, or is likely to be questioned later. For example:
+Write one for a decision that materially affects:
 
-- choosing a framework, database or external service;
-- changing how data is stored or how systems communicate;
-- accepting a known limitation.
+- the architecture or an API;
+- security or the data model;
+- deployment;
+- the boundary between products.
 
 A naming choice or a local refactor doesn't need one. The pull request description is enough.
 
@@ -24,28 +25,29 @@ Keep it to about one page.
 
 Status: accepted
 Date: YYYY-MM-DD
-Ticket: KEY-123
+Owner: who answers for it
+Jira: KEY-123
 
 ## Context
 What problem are we solving, and what constrains us?
 
 ## Options
-What did we consider, and what does each one cost?
+Which alternatives did we consider, and what does each one cost?
 
 ## Decision
 What did we choose, and why?
 
 ## Consequences
-What becomes easier, what becomes harder, and what would make us revisit this?
+What becomes easier, what becomes harder, and what has to be migrated?
 ```
 
-The title, ticket key and content above are illustrative.
+The content above is illustrative. A lightweight record is better than a decision left in a chat or a commit message.
 
 ## Making the decision
 
-1. The owner of the task writes the context and the options.
+1. The person responsible for the task writes the context and the options.
 2. The people affected comment on the document.
-3. The owner decides and records the reasons.
+3. The maintainer decides, and the reasons are recorded.
 
 An unanswered objection gets a reply in the record, even when it doesn't change the outcome.
 

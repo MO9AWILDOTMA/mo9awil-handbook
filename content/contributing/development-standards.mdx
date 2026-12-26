@@ -10,15 +10,19 @@ The complete standards are in [Engineering](/engineering/philosophy) and [Develo
 
 | Topic | What we expect | Full page |
 | --- | --- | --- |
-| Tracking | A Jira ticket exists before the work starts | [Jira](/workflow/jira) |
+| Tracking | A Jira issue exists before the work starts | [Jira](/workflow/jira) |
 | Style | You follow the repository's own conventions and tools | [Code quality](/engineering/code-quality) |
 | Tests | Changed behavior is tested, and a fix comes with a test | [Testing](/engineering/testing) |
 | Security | No secrets and no real customer data, anywhere | [Security and privacy](/engineering/security-and-privacy) |
 | Documentation | It is updated in the same pull request | [Documentation](/engineering/documentation) |
-| AI tools | Their use is disclosed, verified and owned by a person | [AI contributions](/ai/ai-contributions) |
+| AI tools | Their output meets the same standard, and a person remains accountable | [AI contributions](/ai/ai-contributions) |
 
 ## Run the checks locally
 
 Each repository lists its commands in its README. Usually they cover installing dependencies, linting, type checking, testing and building. Run all of them before you push.
 
-If a repository's README and this handbook disagree on a technical detail, follow the README. If they disagree on a rule marked "Required", follow the handbook and tell us.
+## When rules differ
+
+This handbook sets the shared defaults. A repository can add stricter rules of its own. It can't quietly weaken the requirements on Jira, security or review.
+
+If two documents conflict, follow the stricter one and raise the conflict with the maintainer.

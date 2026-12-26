@@ -11,11 +11,12 @@ related: [workflow/code-review, engineering/testing, engineering/documentation]
 - **Functions do one thing.** If the description needs the word "and", consider splitting it.
 - **Types and validation sit at the edges.** Check input where it enters the system, then rely on it inside.
 - **Comments explain why.** The code already shows what it does.
+- **Errors are handled deliberately.** Don't swallow them, and don't show internal details to users.
 - **Dead code is deleted.** Version control remembers it.
 
 ## Follow the repository
 
-Each repository has its own conventions, formatter and linter. Follow them, even when you would have chosen differently. To change a convention, propose it in its own ticket and apply it to the whole repository.
+Each repository has its own conventions, formatter and linter. Follow them, even when you would have chosen differently. To change a convention, propose it in its own Jira issue.
 
 <Note kind="required">
 Do not disable a lint rule, a type check or a test to make a change pass. If the check is wrong, fix the check in a separate change and explain why.
@@ -33,4 +34,4 @@ Mention the new dependency and your reasoning in the pull request.
 
 ## Technical debt
 
-Taking a shortcut can be the right decision. Hiding one never is. Open a ticket that states what was skipped, what the risk is and when it should be revisited, then link it from the pull request.
+Taking a shortcut can be the right decision. Hiding one never is. Open a Jira issue that states what was skipped, what the risk is and when it should be revisited, then link it from the pull request.

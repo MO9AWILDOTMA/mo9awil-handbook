@@ -86,6 +86,15 @@ export function Article({ doc }: { doc: Doc }) {
         {showContents && <InlineTableOfContents headings={doc.headings} />}
         <div className="prose mt-9"><Mdx source={doc.body} /></div>
         <Related doc={doc} />
+        <p className="mt-10 text-sm" data-chrome>
+          <a
+            href={`${site.repository}/edit/main/content/${doc.id}.mdx`}
+            rel="noopener noreferrer"
+            className="font-medium text-accent underline decoration-1 underline-offset-4 transition-colors hover:text-accent-strong"
+          >
+            Suggest a change to this page
+          </a>
+        </p>
         <PreviousNext doc={doc} />
       </article>
       {showContents && (

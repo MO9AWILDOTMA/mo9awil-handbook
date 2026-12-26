@@ -12,13 +12,14 @@ Put the effort where a failure would hurt.
 | Kind of code | What we expect |
 | --- | --- |
 | Business rules and calculations | Automated tests for normal cases, limits and invalid input |
+| Accounting figures | Regression tests for calculations, entries, balances and taxes |
 | Permissions and access to data | Automated tests for who can, and for who cannot |
 | Flows that customers depend on | An automated or documented end-to-end check |
 | Defect fixes | A test that fails without the fix |
 | Visual changes | A manual check on small and large screens, with screenshots in the pull request |
 
-<Note kind="open">
-We don't publish a coverage percentage. Each repository sets its own thresholds and test commands.
+<Note>
+There is no organization-wide coverage percentage. Each repository defines its own checks and commands.
 </Note>
 
 ## What makes a test useful
@@ -32,7 +33,7 @@ A flaky test is a defect. Fix it or remove it. Don't teach people to run it agai
 
 ## Test data
 
-Use invented data. Never copy customer records, documents or credentials into a test, a fixture or a screenshot, even with the names removed. See [Security and privacy](/engineering/security-and-privacy).
+Use invented data, or data that has been properly anonymized. Never copy customer records, documents or credentials into a test, a fixture or a screenshot. Removing the names is not enough. See [Security and privacy](/engineering/security-and-privacy).
 
 ## Quality is not a final step
 
