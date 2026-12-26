@@ -1,0 +1,31 @@
+---
+title: Verification requirements
+navTitle: Verification
+description: Treat AI output as a draft from someone who is confident, fast and sometimes wrong.
+related: [ai/review-and-testing, engineering/testing, workflow/testing-before-merge]
+---
+
+This page is for the person using the tool. Verification happens before you ask anyone else to look.
+
+## Before you submit
+
+- [ ] You have read every line, and you understand it.
+- [ ] You have run it, and it does what the ticket asks for.
+- [ ] Functions, options and packages that it uses exist and are the ones you intended.
+- [ ] Facts, figures and rules were checked against a primary source.
+- [ ] Nothing outside the scope of the task was changed.
+
+## Typical mistakes to look for
+
+| What to look for | How to catch it |
+| --- | --- |
+| An API or package that does not exist | Open its official documentation. Check the exact package name before you install it. |
+| Tests that always pass | Break the code on purpose, and confirm that the test fails |
+| Errors that are caught and ignored | Search the change for empty or generic error handling |
+| An outdated rule or version | Check the date and origin of the source |
+| Extra changes that nobody asked for | Read the full diff, including files that you did not expect |
+| A summary that claims more than was done | Trust the diff and the test output, not the summary |
+
+## Match the effort to the risk
+
+A reworded sentence needs one careful read. A change to a tax calculation needs tests, a source and a reviewer who knows the subject. Ask what would happen if it were wrong and nobody noticed for a month.

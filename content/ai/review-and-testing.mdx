@@ -1,0 +1,27 @@
+---
+title: Reviewing and testing AI-assisted work
+navTitle: Review and testing
+description: The same bar as any other change, with attention to where AI-assisted work tends to fail.
+related: [workflow/code-review, ai/verification, workflow/definition-of-done]
+---
+
+This page is for the reviewer. The [code review](/workflow/code-review) rules apply in full, and this is what to add.
+
+## The bar does not move
+
+AI-assisted work needs a human review, passing checks, tests and documentation before it is merged. Producing it quickly is not a reason to review it quickly.
+
+## What deserves extra attention
+
+- **Volume.** A large change is easy to generate and hard to review. Send it back to be split.
+- **Consistency.** Does it use the repository's existing helpers and patterns, or does it introduce a second way of doing things?
+- **Necessity.** Look for options, layers and fallbacks that no requirement asks for.
+- **The tests.** If the same tool wrote the code and its tests, both may contain the same misunderstanding. Compare the tests with the acceptance criteria, not with the code.
+
+## Ask the author
+
+"Why is it done this way?" is a fair question about any change. If the answer is that the tool suggested it, the review stops until the author has a better one.
+
+## AI as a reviewer
+
+An AI review is a useful extra pass, and it can catch things people overlook. It counts as a comment, never as an approval. Someone still has to decide which of its remarks are right.

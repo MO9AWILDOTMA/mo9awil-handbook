@@ -1,0 +1,36 @@
+---
+title: Testing before merging
+description: The author proves that the change works. The main branch stays ready to release.
+related: [engineering/testing, workflow/definition-of-done, workflow/code-review]
+---
+
+<Note kind="required">
+Do not merge a change that has not been tested, or that has a failing check. "It should work" is not a test result.
+</Note>
+
+## Before you ask for a review
+
+- [ ] The project builds.
+- [ ] Linting, type checks and automated tests pass.
+- [ ] You ran the change yourself and went through each acceptance criterion.
+- [ ] You tried at least one way in which it could fail.
+- [ ] You added or updated tests for the behavior you changed.
+
+## For changes to an interface
+
+- [ ] It works at phone, tablet and desktop widths.
+- [ ] It can be used with a keyboard alone.
+- [ ] Loading, empty and error states make sense.
+- [ ] Text stays readable in every theme the product supports.
+
+## Report what you checked
+
+Write it in the pull request, including what you did not check:
+
+> Tested: created an invoice with 1 and with 200 lines, and with a missing client. Added tests for the total and for the missing client. Not tested: printing in Safari.
+
+That last sentence is valuable. It tells the reviewer where to look.
+
+## When a check fails
+
+Read the failure before you run it again. If the failure has nothing to do with your change, open a ticket for it and say so in the pull request. Don't merge around it.

@@ -1,0 +1,47 @@
+---
+title: Reporting bugs
+description: A good report lets someone else see the problem without asking you anything.
+related: [engineering/security-and-privacy, workflow/how-work-enters, resources/repositories]
+---
+
+<Note kind="required">
+If the bug exposes data or lets someone do what they shouldn't, do not report it publicly. Follow [Reporting a vulnerability](/engineering/security-and-privacy#reporting-a-vulnerability).
+</Note>
+
+## Before you report
+
+- Check that it still happens on the latest version.
+- Search the existing issues. If you find yours, add what is new.
+
+## What to include
+
+```md
+**What happened**
+The invoice total stays at 0 after adding a line.
+
+**What I expected**
+The total updates as soon as the line is saved.
+
+**Steps**
+1. Create an invoice
+2. Add a line with quantity 2 and price 100
+3. Save
+
+**Where**
+Browser and version, device, and the page address.
+
+**How often**
+Every time / sometimes / once.
+```
+
+Add a screenshot or the exact error message if you have it. Remove names, amounts and any other real customer information first.
+
+## Where to send it
+
+- **A public repository:** open an issue there.
+- **One of our websites or services:** write to [contact@mo9awil.com](mailto:contact@mo9awil.com).
+- **You work with us:** create a Jira ticket directly.
+
+## What happens next
+
+We try to reproduce the bug. If we can, it gets a Jira ticket and a priority based on who is affected and how badly. If we can't, we will ask you for more detail.

@@ -1,0 +1,36 @@
+---
+title: Code quality and maintainability
+navTitle: Code quality
+description: Code is ready when someone else can understand it, trust it and change it.
+related: [workflow/code-review, engineering/testing, engineering/documentation]
+---
+
+## What we look for
+
+- **Names say what things are.** `overdueInvoices` needs no comment; `data2` does.
+- **Functions do one thing.** If the description needs the word "and", consider splitting it.
+- **Types and validation sit at the edges.** Check input where it enters the system, then rely on it inside.
+- **Comments explain why.** The code already shows what it does.
+- **Dead code is deleted.** Version control remembers it.
+
+## Follow the repository
+
+Each repository has its own conventions, formatter and linter. Follow them, even when you would have chosen differently. To change a convention, propose it in its own ticket and apply it to the whole repository.
+
+<Note kind="required">
+Do not disable a lint rule, a type check or a test to make a change pass. If the check is wrong, fix the check in a separate change and explain why.
+</Note>
+
+## Dependencies
+
+Each dependency is code that we did not write but still answer for. Before adding one, check that:
+
+1. the platform or an existing dependency doesn't already cover the need;
+2. it is actively maintained and its license allows our use;
+3. its size is proportionate to what we use it for.
+
+Mention the new dependency and your reasoning in the pull request.
+
+## Technical debt
+
+Taking a shortcut can be the right decision. Hiding one never is. Open a ticket that states what was skipped, what the risk is and when it should be revisited, then link it from the pull request.

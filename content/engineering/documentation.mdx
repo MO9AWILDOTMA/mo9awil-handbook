@@ -1,0 +1,32 @@
+---
+title: Documentation standards
+navTitle: Documentation
+description: Write what the next person needs, keep it near the code, and update it in the same change.
+related: [engineering/architecture-decisions, culture/communication, contributing/proposing-improvements]
+---
+
+## What each repository should explain
+
+A new contributor should be able to answer these from the README, without asking:
+
+1. What is this, and who is it for?
+2. How do I run it on my machine?
+3. How do I run the checks and the tests?
+4. Which configuration does it need? Names and purpose only, never real values.
+5. Where do I go next, or whom do I ask?
+
+## Update it with the change
+
+If a pull request changes how something behaves, is configured or is run, it also changes the documentation. Out-of-date instructions are worse than none, because people trust them.
+
+## How we write
+
+- Start with what the reader wants to do.
+- Use short sentences and everyday words.
+- Show an example when a description takes more than two sentences.
+- Use the same name for the same thing everywhere.
+- State what is true today. Keep plans in tickets.
+
+## What does not belong in public documentation
+
+Credentials, internal addresses, customer information, personal details and security weaknesses that are still open. If you are unsure whether something is public, treat it as private and ask.

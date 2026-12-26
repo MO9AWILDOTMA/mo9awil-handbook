@@ -1,0 +1,39 @@
+---
+title: Definition of Done
+description: One shared meaning of "done", so that finished work stays finished.
+related: [workflow/testing-before-merge, workflow/issue-lifecycle, engineering/releases]
+---
+
+A task is done when all of this is true. Until then it is in progress, however close it is.
+
+## The checklist
+
+### The work
+
+- [ ] Every acceptance criterion on the Jira ticket is met.
+- [ ] Known limitations are written down, each with its own ticket.
+
+### The code
+
+- [ ] A person other than the author has reviewed and approved it.
+- [ ] It is merged into the main branch, with all checks passing.
+- [ ] It contains no secrets, no customer data and no leftover debugging code.
+
+### The proof
+
+- [ ] New behavior is covered by tests at the right level.
+- [ ] The author has verified the change by using it.
+
+### The record
+
+- [ ] Documentation matches the new behavior.
+- [ ] Significant decisions are recorded.
+- [ ] The ticket links to the pull request and reflects what was delivered.
+
+## When an item does not apply
+
+Some items won't apply to every task. A text correction doesn't need an automated test. Say so in the pull request, so that the reviewer knows it was considered and not forgotten.
+
+## Done and released
+
+Done means ready to release. If a task is only useful once customers have it, make the release part of its acceptance criteria and follow the [release practices](/engineering/releases).

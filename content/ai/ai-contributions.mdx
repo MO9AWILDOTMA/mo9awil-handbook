@@ -1,0 +1,31 @@
+---
+title: Rules for AI-generated contributions
+navTitle: AI-generated contributions
+description: What a contribution must meet when AI tools produced a meaningful part of it.
+related: [contributing/pull-request-process, ai/accountability, workflow/jira]
+---
+
+These rules apply to everyone, inside and outside the organization.
+
+## The rules
+
+1. **Start from a ticket.** AI-assisted work needs a [Jira ticket](/workflow/jira) with acceptance criteria before it begins.
+2. **Put a person behind it.** A person submits it, answers for it and responds to the review.
+3. **Say so.** Mention in the pull request that AI tools contributed, and to what.
+4. **Keep it focused.** One purpose, a reviewable size and no unrelated changes.
+5. **Show the evidence.** Describe what you verified and how.
+6. **Respect the source.** Don't submit code whose origin or license you have reason to doubt.
+
+## What to write in the pull request
+
+> AI assistance: drafted the CSV parser and its tests. I rewrote the date handling, checked the column format against the specification, and tested with an empty file and with 5,000 invented rows.
+
+There is no penalty for saying it. It helps the reviewer know where to look. Autocompletion of a few words does not need a mention.
+
+## What we will close
+
+- Changes that the author can't explain.
+- Bulk or automated submissions that no one has asked for.
+- Bug or security reports that nobody has reproduced.
+
+We will say why, and you are welcome to come back with a version that meets the rules.

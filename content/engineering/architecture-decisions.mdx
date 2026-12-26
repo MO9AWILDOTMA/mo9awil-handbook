@@ -1,0 +1,54 @@
+---
+title: Architecture and technical decisions
+navTitle: Technical decisions
+description: Decide deliberately, write down why, and keep the record next to the code.
+related: [engineering/documentation, culture/collaboration, workflow/how-work-enters]
+---
+
+## When to write a decision record
+
+Write one when a choice is hard to reverse, affects more than one part of the system, or is likely to be questioned later. For example:
+
+- choosing a framework, database or external service;
+- changing how data is stored or how systems communicate;
+- accepting a known limitation.
+
+A naming choice or a local refactor doesn't need one. The pull request description is enough.
+
+## What it contains
+
+Keep it to about one page.
+
+```md
+# Use a queue for document processing
+
+Status: accepted
+Date: YYYY-MM-DD
+Ticket: KEY-123
+
+## Context
+What problem are we solving, and what constrains us?
+
+## Options
+What did we consider, and what does each one cost?
+
+## Decision
+What did we choose, and why?
+
+## Consequences
+What becomes easier, what becomes harder, and what would make us revisit this?
+```
+
+The title, ticket key and content above are illustrative.
+
+## Making the decision
+
+1. The owner of the task writes the context and the options.
+2. The people affected comment on the document.
+3. The owner decides and records the reasons.
+
+An unanswered objection gets a reply in the record, even when it doesn't change the outcome.
+
+## Changing a decision
+
+Records are not edited to match the present. When a decision is replaced, write a new record and mark the old one as superseded, with a link. The history is the point.

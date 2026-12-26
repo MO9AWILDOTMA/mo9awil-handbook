@@ -1,0 +1,48 @@
+---
+title: Code review
+description: A second person confirms that a change is correct, clear and worth maintaining.
+related: [workflow/branches-and-pull-requests, culture/communication, ai/review-and-testing]
+---
+
+<Note kind="required">
+Every change is reviewed by a person before it is merged. Automated checks and AI reviewers can assist, but they do not replace that person.
+</Note>
+
+## What a reviewer checks
+
+In this order, because there is no sense in polishing something that shouldn't be merged:
+
+1. **Purpose.** Does it solve the problem on the ticket, and only that?
+2. **Correctness.** What happens with empty, unexpected or very large input?
+3. **Security.** Who can reach this, and what could they see or change?
+4. **Clarity.** Would you understand it in six months?
+5. **Tests.** Would they fail if the code were wrong?
+6. **Documentation.** Does anything written elsewhere need to change?
+
+Leave formatting to the formatter.
+
+## How to comment
+
+Say how much each comment matters, so the author knows what blocks the merge.
+
+| Prefix | Meaning |
+| --- | --- |
+| Blocking | Has to be resolved before merging |
+| Question | I need to understand this before I can approve |
+| Suggestion | Would improve it, and it is your decision |
+
+Explain the reason, not only the request. If a discussion goes back and forth more than twice, talk, then write down the conclusion.
+
+## For authors
+
+- Reply to every comment, even if only to say that it is done.
+- If you disagree, explain. Your reason may be the missing comment in the code.
+- Don't merge over an open blocking comment.
+
+## For reviewers
+
+Respond promptly. If you can't review it soon, say so, so that the author can ask someone else. Approving means that you share responsibility for the change. If you did not understand part of it, you are not ready to approve.
+
+<Note kind="open">
+The number of approvals and who can give them are set for each repository.
+</Note>

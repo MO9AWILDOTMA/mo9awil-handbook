@@ -1,0 +1,41 @@
+---
+title: Pull-request process
+description: The steps from an agreed change to a merged one.
+related: [workflow/branches-and-pull-requests, workflow/code-review, workflow/definition-of-done]
+---
+
+## Step by step
+
+<Stages>
+<Stage name="Agree">The change has a Jira ticket, and you have its key. If you are outside the organization, a maintainer gives it to you.</Stage>
+<Stage name="Branch">Fork the repository, or create a branch if you have access. Include the key in the branch name.</Stage>
+<Stage name="Build">Make the change in small commits, with its tests and documentation.</Stage>
+<Stage name="Check">Go through [Testing before merging](/workflow/testing-before-merge) and read your own diff.</Stage>
+<Stage name="Open">Open the pull request and fill in the description below.</Stage>
+<Stage name="Review">Reply to the comments, and push fixes to the same branch.</Stage>
+<Stage name="Merge">Once it is approved and the checks pass, it is merged and the ticket is updated.</Stage>
+</Stages>
+
+## A description you can copy
+
+If the repository has its own template, use that one instead.
+
+```md
+## Why
+KEY-123: the problem, in one sentence.
+
+## What changed
+The approach, and anything you decided against.
+
+## How it was checked
+Tests added, and what you tried by hand.
+What you did not check.
+
+## Notes for the reviewer
+Risks, open questions, screenshots.
+AI assistance: none, or what it was used for.
+```
+
+## If it is not merged
+
+Sometimes a good change doesn't fit the direction of the project. We will tell you as early as we can. Agreeing on the problem first is the best way to avoid it.

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "introduction",
+    "title": "Introduction",
+    "summary": "Who we are and what we are here to do.",
+    "pages": ["welcome", "what-we-build", "mission", "organization"]
+  },
+  {
+    "id": "culture",
+    "title": "Culture",
+    "summary": "How we think and how we treat the work and each other.",
+    "pages": ["philosophy", "core-values", "collaboration", "ownership", "communication", "learning"]
+  },
+  {
+    "id": "products",
+    "title": "Products",
+    "summary": "What exists today, and what is still being built.",
+    "pages": ["mo9awil", "mouhassib", "direction", "how-they-relate"]
+  },
+  {
+    "id": "engineering",
+    "title": "Engineering",
+    "summary": "The standards our software is held to.",
+    "pages": ["philosophy", "code-quality", "architecture-decisions", "testing", "security-and-privacy", "documentation", "releases"]
+  },
+  {
+    "id": "workflow",
+    "title": "Development workflow",
+    "summary": "The path a change takes, from request to done.",
+    "pages": ["how-work-enters", "jira", "issue-lifecycle", "branches-and-pull-requests", "code-review", "testing-before-merge", "definition-of-done"]
+  },
+  {
+    "id": "ai",
+    "title": "AI-assisted development",
+    "summary": "Using AI tools without giving away responsibility.",
+    "pages": ["responsible-use", "accountability", "verification", "review-and-testing", "data-protection", "ai-contributions"]
+  },
+  {
+    "id": "contributing",
+    "title": "Contributing",
+    "summary": "How to help, and what we ask in return.",
+    "pages": ["getting-started", "expectations", "development-standards", "pull-request-process", "reporting-bugs", "proposing-improvements"]
+  },
+  {
+    "id": "resources",
+    "title": "Resources",
+    "summary": "Repositories, websites and contact details.",
+    "pages": ["repositories", "websites-and-documentation", "contact"]
+  }
+]

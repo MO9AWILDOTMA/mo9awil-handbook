@@ -1,0 +1,46 @@
+---
+title: Data protection and confidentiality
+navTitle: Data protection
+description: What you type into a tool leaves your hands. Decide what may leave before you type.
+related: [engineering/security-and-privacy, ai/responsible-use, resources/contact]
+---
+
+<Note kind="required">
+
+Never give an AI tool:
+
+- passwords, keys, tokens or connection strings;
+- customer or client data, including accounting documents, invoices and identity documents;
+- personal information about anyone;
+- confidential business information, unless the tool has been approved for it.
+
+</Note>
+
+## What you can share
+
+| Material | May you share it? |
+| --- | --- |
+| Public code and public documentation | Yes |
+| Invented examples and test data | Yes |
+| Private source code | Only with a tool approved for that repository |
+| Logs and error messages | After removing names, identifiers, addresses and secrets |
+| Real customer data | No |
+
+## Removing the name is not enough
+
+A document can identify a person or a company through an amount, a date or a reference number. Don't edit a real document into an example. Write a new one with invented values.
+
+## Tools that can act
+
+Some tools read files, run commands or connect to other services. Before you start one:
+
+- give it access only to what the task needs;
+- keep secrets out of the folders that it can read;
+- keep it away from live customer data;
+- review an action before you allow it, above all if it can't be undone.
+
+Text that the tool reads, such as a web page or a document, can contain instructions meant to mislead it. Watch for behavior that you didn't ask for.
+
+## If something was shared by mistake
+
+Say so immediately. Rotate any exposed secret, note what was shared and with which tool, and follow the steps for [a leaked secret](/engineering/security-and-privacy#if-a-secret-leaks).

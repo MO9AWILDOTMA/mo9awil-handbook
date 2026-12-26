@@ -1,0 +1,34 @@
+---
+title: Release and deployment practices
+navTitle: Releases
+description: Release small changes, know how to undo them, and check that they work.
+related: [workflow/definition-of-done, engineering/testing, culture/ownership]
+---
+
+## Before a release
+
+- [ ] The change has been reviewed and merged through a pull request.
+- [ ] The automated checks pass on the exact version being released.
+- [ ] Required configuration and data migrations are ready and described.
+- [ ] You know how to undo it.
+- [ ] The people affected know that it is coming.
+
+## Release in small steps
+
+A release with one change tells you what caused a problem. A release with twenty gives you a list of suspects. When a change is large, release it in parts that each work on their own.
+
+## After a release
+
+The owner of the change checks it in the live environment. Go through the main path as a user would, and look at the errors. "It deployed" is not the same as "it works".
+
+## When a release causes harm
+
+Undo first, investigate second. Restoring a working version is nearly always faster and safer than writing a fix under pressure. Then follow the steps in [Ownership and accountability](/culture/ownership).
+
+## Data migrations
+
+Treat these with extra care, because code can be rolled back more easily than data. Test the migration on realistic invented data, make sure a backup exists, and avoid removing a column or table in the same release that stops using it.
+
+<Note kind="open">
+Environments, release approvals and hosting details are not described publicly.
+</Note>

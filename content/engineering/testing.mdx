@@ -1,0 +1,39 @@
+---
+title: Testing and quality assurance
+navTitle: Testing
+description: Tests are how we know a change works, and how we find out when it stops working.
+related: [workflow/testing-before-merge, engineering/releases, ai/verification]
+---
+
+## What to test
+
+Put the effort where a failure would hurt.
+
+| Kind of code | What we expect |
+| --- | --- |
+| Business rules and calculations | Automated tests for normal cases, limits and invalid input |
+| Permissions and access to data | Automated tests for who can, and for who cannot |
+| Flows that customers depend on | An automated or documented end-to-end check |
+| Defect fixes | A test that fails without the fix |
+| Visual changes | A manual check on small and large screens, with screenshots in the pull request |
+
+<Note kind="open">
+We don't publish a coverage percentage. Each repository sets its own thresholds and test commands.
+</Note>
+
+## What makes a test useful
+
+- It checks behavior that someone relies on, not how the code happens to be written.
+- Its name says what should be true.
+- It fails for one reason.
+- It gives the same result every time.
+
+A flaky test is a defect. Fix it or remove it. Don't teach people to run it again.
+
+## Test data
+
+Use invented data. Never copy customer records, documents or credentials into a test, a fixture or a screenshot, even with the names removed. See [Security and privacy](/engineering/security-and-privacy).
+
+## Quality is not a final step
+
+Think about how you will test a change when you write its [acceptance criteria](/workflow/issue-lifecycle). If you can't describe the check, the requirement isn't clear yet.

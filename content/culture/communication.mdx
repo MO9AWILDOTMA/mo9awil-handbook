@@ -1,0 +1,37 @@
+---
+title: Communication and feedback
+description: Be direct, be specific, and put lasting information where people will look for it.
+related: [culture/collaboration, workflow/code-review, engineering/documentation]
+---
+
+## Put it where it will be found
+
+| What you have | Where it belongs |
+| --- | --- |
+| Progress, blockers or scope changes on a task | The Jira ticket |
+| A question or comment about specific code | The pull request |
+| A decision with consequences beyond one task | A written [decision record](/engineering/architecture-decisions) |
+| How something works or how to run it | The repository's documentation |
+
+A quick conversation is often the fastest way to resolve something. Afterwards, write the conclusion in the right place.
+
+## Write so that people can act
+
+Lead with what you need. Give the context after it. Compare:
+
+> The export is broken again, can someone look?
+
+> CSV export fails for invoices without a due date. I can reproduce it on the current main branch. I need a decision: skip those rows, or export an empty value?
+
+The second message can be answered in one reply.
+
+## Give feedback on the work
+
+- Describe what you saw and its effect, not the person.
+- Say whether it is a blocker or a preference.
+- Offer an alternative when you have one.
+- Say what is good, too, and be just as specific.
+
+## Receive it well
+
+Assume the person wants the work to succeed. Ask for an example if the point is unclear. You can disagree, as long as you explain why.

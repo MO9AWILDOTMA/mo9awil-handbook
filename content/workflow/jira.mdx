@@ -1,0 +1,42 @@
+---
+title: Jira is required
+navTitle: Jira
+description: Jira is our task-management system. Every development task has a ticket, without exception.
+related: [workflow/issue-lifecycle, workflow/branches-and-pull-requests, workflow/how-work-enters]
+---
+
+<Note kind="required">
+No development work starts without a Jira ticket. This covers features, fixes, refactoring, maintenance, documentation and AI-assisted work, whatever the size.
+</Note>
+
+## Why we insist
+
+- **One place to look.** Anyone can see what is in progress, who owns it and why it exists.
+- **A trace.** From a line of code you can find the pull request, then the ticket, then the reason.
+- **An honest picture.** Work that isn't recorded can't be planned, handed over or credited.
+
+## What it means in practice
+
+| Situation | What to do |
+| --- | --- |
+| You notice a small bug while working on something else | Create a ticket for it. Fix it separately. |
+| The fix takes two minutes | Create the ticket anyway. One sentence is enough. |
+| The scope grows while you work | Update the ticket, or split the extra part into a new one. |
+| You agreed on something in a conversation | Write the conclusion on the ticket. |
+| An AI tool produced the change | The same rule applies, and a person owns the ticket. |
+
+## What a ticket contains
+
+- A title that describes the outcome or the defect.
+- The problem and who it affects.
+- [Acceptance criteria](/workflow/issue-lifecycle).
+- One assignee, who is the owner.
+- Links to the pull request and to related tickets.
+
+## GitHub issues
+
+An issue opened on a public repository is a welcome way to reach us. It doesn't replace the ticket: when we decide to work on an issue, we create a Jira ticket and link the two.
+
+<Note>
+Our Jira workspace is not public. Outside contributors don't need access to it. A maintainer creates the ticket and gives you its key.
+</Note>

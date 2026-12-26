@@ -1,0 +1,24 @@
+---
+title: Development standards
+description: The minimum for any code contribution, with links to the full rules.
+related: [engineering/code-quality, engineering/testing, workflow/testing-before-merge]
+---
+
+The complete standards are in [Engineering](/engineering/philosophy) and [Development workflow](/workflow/how-work-enters). Use this page as a summary while you work.
+
+## The minimum
+
+| Topic | What we expect | Full page |
+| --- | --- | --- |
+| Tracking | A Jira ticket exists before the work starts | [Jira](/workflow/jira) |
+| Style | You follow the repository's own conventions and tools | [Code quality](/engineering/code-quality) |
+| Tests | Changed behavior is tested, and a fix comes with a test | [Testing](/engineering/testing) |
+| Security | No secrets and no real customer data, anywhere | [Security and privacy](/engineering/security-and-privacy) |
+| Documentation | It is updated in the same pull request | [Documentation](/engineering/documentation) |
+| AI tools | Their use is disclosed, verified and owned by a person | [AI contributions](/ai/ai-contributions) |
+
+## Run the checks locally
+
+Each repository lists its commands in its README. Usually they cover installing dependencies, linting, type checking, testing and building. Run all of them before you push.
+
+If a repository's README and this handbook disagree on a technical detail, follow the README. If they disagree on a rule marked "Required", follow the handbook and tell us.

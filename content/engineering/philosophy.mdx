@@ -1,0 +1,33 @@
+---
+title: Engineering philosophy
+description: Build the simplest thing that solves the problem, and make it easy to change later.
+related: [engineering/code-quality, culture/philosophy, workflow/definition-of-done]
+---
+
+Most of the cost of software comes after it is written. Our engineering choices favor the people who will read, run and change it.
+
+## Principles
+
+### Understand before you build
+
+Restate the problem in your own words on the ticket. If the owner of the request doesn't recognize it, you have saved yourself the wrong solution.
+
+### Prefer boring solutions
+
+Choose well-understood tools and patterns. Something new has to earn its place by solving a problem the current approach can't, and by being something we can maintain.
+
+### Work in small steps
+
+Small changes are easier to review, test, release and undo. If a change is hard to describe in one sentence, look for a way to split it.
+
+### Make failure visible
+
+Handle errors where you can do something about them. Everywhere else, let them surface with enough context to diagnose. An error that is silently swallowed becomes someone's lost afternoon.
+
+### Leave it better
+
+Improve the code you touch, within the scope of your task. Larger cleanups get their own ticket.
+
+## When principles conflict
+
+Correctness and security come first, then clarity, then speed of delivery. If you have to trade one of the first two for the third, that is a decision for the ticket, in writing, before you make it.

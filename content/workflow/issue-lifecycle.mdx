@@ -1,0 +1,42 @@
+---
+title: Issue lifecycle and acceptance criteria
+navTitle: Issue lifecycle
+description: What each stage of a task means, and how to write criteria that can be checked.
+related: [workflow/jira, workflow/definition-of-done, culture/ownership]
+---
+
+## The stages of a task
+
+<Stages>
+<Stage name="To clarify">The problem is recorded, but not yet understood well enough to start.</Stage>
+<Stage name="Ready">Acceptance criteria are written, the size is reasonable and nothing blocks it.</Stage>
+<Stage name="In progress">The owner is working on it. The ticket reflects the real state.</Stage>
+<Stage name="In review">A pull request is open, and the author believes the work is complete.</Stage>
+<Stage name="Done">It meets the [Definition of Done](/workflow/definition-of-done).</Stage>
+</Stages>
+
+<Note>
+These are the stages that every task passes through. The columns on a particular Jira board may have other names.
+</Note>
+
+If a task is blocked, say so on the ticket: what is blocking it, who can resolve it, and what you are doing in the meantime.
+
+## Writing acceptance criteria
+
+Acceptance criteria state what must be true for the task to be accepted. Someone who did not write the code should be able to check each one and answer yes or no.
+
+| Too vague | Can be checked |
+| --- | --- |
+| The form is user-friendly | Submitting without an email shows a message next to the field, and keeps what was typed |
+| Export works | The exported file contains one row per invoice in the selected period |
+| Handles errors | If the upload fails, the user sees why and can try again without starting over |
+
+Include what should happen when things go wrong, and say what is out of scope if someone could reasonably expect it.
+
+## Keeping the size reasonable
+
+If a task can't be reviewed in one sitting, split it. Split by outcome, so that each part is useful on its own, rather than by layer.
+
+## When criteria change
+
+Change them on the ticket, with the reason, before you change the code. The person who asked for the work should know.
