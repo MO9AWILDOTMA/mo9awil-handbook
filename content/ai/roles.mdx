@@ -1,20 +1,23 @@
 ---
 title: Roles of people and AI tools
 navTitle: Roles
-description: Which tool does what, and which decisions always belong to a person.
-related: [ai/accountability, ai/ai-contributions, workflow/jira]
+description: What people do, what each tool is for when you choose to use one, and which decisions stay with people.
+related: [ai/responsible-use, ai/accountability, ai/ai-contributions, workflow/jira]
 ---
+
+AI tools are [optional](/ai/responsible-use). This page describes what each one is for when someone chooses to use it. It doesn't mean that every task goes through a tool.
 
 ## Who does what
 
 | Role | Responsible for |
 | --- | --- |
 | Human maintainer | Sets priorities, confirms scope, settles product questions, approves changes and accepts the outcome |
-| Claude | Primary coding agent. Carries out implementation work within the project's instructions and the scope of the Jira issue. |
-| ChatGPT | Support for planning, technical analysis, prompt preparation, documentation and review. It is not a member of the development team, and not the primary implementation agent. |
+| Team members and contributors | Do the work, by hand or with the help of a tool, and answer for what they submit |
+| Claude | The primary coding agent, when a task is given to an agent. It works within the project's instructions and the scope of the Jira issue. |
+| ChatGPT | Support for questions, planning, technical analysis, prompt preparation, documentation and review. It is not a member of the development team, and not the primary implementation agent. |
 | Other agents and local models | Bounded tasks that a maintainer has explicitly assigned to them |
 
-Every one of them works under the same Jira, security and review requirements, and their output is checked to the same standard as work written by a person.
+The Jira, security and review requirements are the same for all of them. Work done with a tool is checked to the same standard as work done by hand.
 
 ## What a tool does not decide
 
@@ -24,7 +27,9 @@ Tools do not own product decisions. The maintainer remains accountable for scope
 An AI agent does not merge or release a change unless the maintainer and the repository's policy explicitly authorize it.
 </Note>
 
-## Before an agent starts
+## Before a coding agent starts
+
+This applies when an agent works directly on a repository. For questions in a chat, see [Asking for help in a chat](/ai/responsible-use#asking-for-help-in-a-chat).
 
 1. It identifies the Jira issue, and confirms its scope and acceptance criteria.
 2. It confirms the target repository and branch.

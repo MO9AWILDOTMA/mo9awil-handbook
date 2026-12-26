@@ -1,22 +1,41 @@
 ---
 title: Responsible use of AI
-description: AI tools can speed up our work. They do not lower the standard, and they do not own the result.
+description: AI is optional. Use it as much or as little as you like, and stay responsible for the result.
 related: [ai/roles, ai/data-protection, ai/verification]
 ---
 
-These rules apply to every automated assistant used on our work: chat assistants, coding agents and local models, whether they complete a line or carry out a whole task.
+You don't have to use AI to work here. Some of us write all our code by hand, some ask a question in a chat now and then, and some hand a whole task to a coding agent. Each of these is a normal way to work, and we judge the result, not the method.
 
-## The short version
+## Choose how you work
 
-1. Each tool has a [defined role](/ai/roles), and a person remains [accountable](/ai/accountability).
-2. Work [starts from a Jira issue](/workflow/jira), and stays within its scope.
-3. Generated code is untrusted until it has been [reviewed and tested](/ai/review-and-testing).
+| Way of working | What it looks like | What we expect |
+| --- | --- | --- |
+| Without AI | You write and debug the code yourself | The same [engineering standards](/engineering/philosophy) as everyone else |
+| Asking in a chat | You ask a question, or paste an error or a few lines of code, and get an explanation | You share [nothing sensitive](/ai/data-protection), and check the answer |
+| Copying a fix from a chat | You copy corrected code into your branch yourself | You understand it, adapt it and test it. From then on, it is your code. |
+| Using a coding agent | A tool such as Claude edits the files for you, within a Jira issue | You read the full diff and follow the [rules for AI-generated contributions](/ai/ai-contributions) |
+
+You can change from one task to the next. Nobody has to justify working without AI.
+
+## Asking for help in a chat
+
+1. Copy only the lines and the error message that matter, never the whole project.
+2. Remove secrets, names and customer data first.
+3. Ask why the bug happens, not only for the corrected code.
+4. Read the answer line by line before you copy it. If you can't explain a line, don't use it.
+5. Run the code and the relevant tests in the project. "It should work" in a chat is not a test.
+
+## The rules in every case
+
+1. A person remains [accountable](/ai/accountability) for the change.
+2. Work [starts from a Jira issue](/workflow/jira), and stays within its scope. Asking a question or learning something doesn't need one.
+3. Code from an AI tool is untrusted until it has been [reviewed and tested](/ai/review-and-testing).
 4. [Secrets and customer data](/ai/data-protection) stay out of the tools.
 5. Reports say only what was [actually verified](/ai/verification).
 
 ## When to stop and ask
 
-An agent, or the person using it, stops before going further if:
+Whether you work by hand, with a chat or with an agent, stop before going further if:
 
 - the Jira issue is missing, contradictory or doesn't cover the work;
 - a permission that the work requires is not available;
@@ -29,15 +48,9 @@ Stopping is the expected behavior here. Guessing is not.
 
 ## Changes that need explicit scope and tests
 
-An agent doesn't touch any of these unless the Jira issue says so:
+A coding agent doesn't touch any of these unless the Jira issue says so. Be just as careful with code copied from a chat:
 
 - public APIs and database schemas;
 - authentication, authorization and the separation between customers;
 - accounting rules and payment behavior;
 - deployment infrastructure.
-
-## Where it tends to help
-
-- Exploring unfamiliar code or documentation
-- Drafting tests, documentation and repetitive code
-- Listing edge cases and alternatives you may have missed

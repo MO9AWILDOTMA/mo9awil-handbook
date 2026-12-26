@@ -32,7 +32,7 @@
   {
     "id": "ai",
     "title": "AI-assisted development",
-    "summary": "Using AI tools without giving away responsibility.",
+    "summary": "AI is optional. Responsibility is not.",
     "pages": ["responsible-use", "roles", "accountability", "verification", "review-and-testing", "data-protection", "ai-contributions"]
   },
   {

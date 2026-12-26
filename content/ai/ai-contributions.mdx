@@ -1,9 +1,11 @@
 ---
 title: Rules for AI-generated contributions
 navTitle: AI-generated contributions
-description: What a contribution must meet when an AI tool did the work, from the Jira issue to the final report.
+description: What a contribution must meet when it contains code from an AI tool, copied from a chat or written by an agent.
 related: [ai/roles, workflow/branches-and-pull-requests, workflow/definition-of-done]
 ---
+
+These rules apply when a change contains code from an AI tool, whether you copied it from a chat or an agent wrote it. If you only asked questions and wrote the code yourself, the normal [workflow](/workflow/branches-and-pull-requests) is all you need.
 
 ## The rules
 
@@ -14,7 +16,16 @@ related: [ai/roles, workflow/branches-and-pull-requests, workflow/definition-of-
 5. **Meet the same bar.** AI-assisted work is reviewed and tested like any other work.
 6. **Leave Done to the evidence.** An agent reporting that it has finished doesn't make a task [done](/workflow/definition-of-done).
 
-## What to report at the end
+## If you copied code from a chat
+
+- Adapt it to the conventions and helpers of the repository.
+- Check that every function and package it uses exists.
+- Test it in the project, including the case that was failing.
+- Describe the pull request in your own words.
+
+You don't need the full report below. The usual [pull-request description](/contributing/pull-request-process) is enough.
+
+## What a coding agent reports at the end
 
 - The Jira key and its status
 - The repository, the branch and the files that changed
